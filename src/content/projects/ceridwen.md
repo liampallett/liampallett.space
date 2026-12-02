@@ -7,5 +7,4 @@ tags:
   - "Python"
   - "Ollama"
   - "Local LLM"
-current: true
 ---

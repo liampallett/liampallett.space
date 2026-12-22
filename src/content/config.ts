@@ -17,7 +17,7 @@ const projects = defineCollection({
         title: z.string(),
         description: z.string(),
         date: z.date(),
-        link: z.string(),
+        link: z.string().optional(),
         tags: z.array(z.string()),
         current: z.boolean().default(false),
     }),

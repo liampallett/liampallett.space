@@ -4,12 +4,20 @@ const { title, link, description, date, tags = [], external = false } = Astro.pr
 
 <div class="card">
     <h2 class="card-title">
-        <a
-            href={link}
-            class="link"
-            target={external ? "_blank" : undefined}
-            rel={external ? "noopener noreferrer" : undefined}>{title}</a
-        >
+        {
+            link ? (
+                <a
+                    href={link}
+                    class="link"
+                    target={external ? "_blank" : undefined}
+                    rel={external ? "noopener noreferrer" : undefined}
+                >
+                    {title}
+                </a>
+            ) : (
+                title
+            )
+        }
     </h2>
     <p>{description}</p>
     {date && <p class="date">{date.toLocaleDateString()}</p>}

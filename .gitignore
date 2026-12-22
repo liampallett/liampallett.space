@@ -22,8 +22,9 @@ pnpm-debug.log*
 # jetbrains setting folder
 .idea/
 
-# claude.md file
+# Claude
 CLAUDE.md
+.claude/
 # Local Netlify folder
 .netlify
 
